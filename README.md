@@ -1,7 +1,7 @@
 # hw01-hello
 
 Hello!
-My name is Lasha Gelashvili
+My name is Lasha Gelashvili.
 By the end of the year I want to build something special, though I don't know yet what it will be.
 
 PS D:\10x> node -v
